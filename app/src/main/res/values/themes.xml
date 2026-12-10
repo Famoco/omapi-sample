@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Window theme only: the UI itself is styled by Compose (ui/theme/Theme.kt). -->
+    <style name="Theme.OmapiSample" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/famoco_light_grey</item>
+    </style>
+</resources>

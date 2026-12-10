@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Famoco brand colors used outside Compose (launcher icon, window background). -->
+    <color name="famoco_dark_green">#003B3B</color>
+    <color name="famoco_light_grey">#F5F7FD</color>
+</resources>

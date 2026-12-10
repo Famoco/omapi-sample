@@ -1,0 +1,11 @@
+Famoco OMAPI Sample
+Copyright 2026 Famoco
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The Famoco name and logos (app/src/main/res/drawable-nodpi/famoco_logo_horizontal_white.png,
+ic_launcher_foreground.png) are trademarks of Famoco and are not licensed under the Apache License.
+
+This product includes the Montserrat typeface (app/src/main/res/font/montserrat_*.ttf),
+Copyright 2011 The Montserrat Project Authors, licensed under the SIL Open Font License 1.1
+(see third_party/montserrat/OFL.txt).

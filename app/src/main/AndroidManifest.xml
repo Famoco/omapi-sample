@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+        OMAPI needs no Android permission for regular apps: access to each Secure Element
+        applet is granted by the access rules stored on the SE itself (ARA-M / ARF),
+        which are matched against this app's signing certificate. See docs/ACCESS_CONTROL.md.
+
+        The features below let the app run on devices with any combination of SE readers.
+        Set required="true" on the ones your product cannot work without, so that it is
+        only installable on compatible devices.
+    -->
+    <uses-feature
+        android:name="android.hardware.se.omapi.ese"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.se.omapi.uicc"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.se.omapi.sd"
+        android:required="false" />
+
+    <application
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.OmapiSample">
+
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
