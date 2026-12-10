@@ -48,7 +48,7 @@ provides an OMAPI service.
 | Android       | 9 (API 28) or later: `android.se.omapi` was introduced in Android 9             |
 | Device        | An OMAPI service (`SecureElementService`) and at least one Secure Element       |
 | Access rights | An access rule on the SE that allows this app, see [Access control](#access-control) |
-| Build         | JDK 17 or later, Android SDK platform 37                                        |
+| Build         | JDK 17 or later, Android SDK platform 37.1                                      |
 
 No Android permission is needed: OMAPI access is controlled by the Secure Element itself.
 

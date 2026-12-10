@@ -5,7 +5,12 @@ plugins {
 
 android {
     namespace = "com.famoco.omapisample"
-    compileSdk = 37
+    // Android 17 QPR1 SDK (37.1): required by the Compose libraries of BOM 2026.12.
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         applicationId = "com.famoco.omapisample"
